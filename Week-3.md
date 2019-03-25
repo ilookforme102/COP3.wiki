@@ -10,4 +10,4 @@ After have some knowledge about Google Chart, it's the time to make the heatmap 
 Learning new libray never a easy thing but I have mastered this library  for only a short time.
 
 ## How many hours that you work?
-8 hours per day from Monday to Friday Total: 50 hours
+8 hours per day from Monday to Friday Total: 40 hours
