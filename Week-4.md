@@ -1,13 +1,13 @@
 ## What have you done so far( after the last report)?
-Find out and reading document about google chart library of Google.
-Create some specific posts for wordpress and customizing the UI by CSS, 
-remove some redudent codes on the website.
+I made a very interactive heatmap for the Skin Cancer Index (SCI) by Goole Chart Library.
+Every time you hover a country on map, it will displays the information about that country on a table.
 
 ## What am i planning to do before next status report?
-After have some knowledge about Google Chart, it's the time to make the heatmap for Skin Cancer Index project
+Making the last visualization for Women in Tech
+Finalizing the project.
 
 ## Are there any problems or issues preventing work?
-Learning new libray never a easy thing but I have mastered this library  for only a short time.
+We dont restore data on server so we have convert Exel data to Json data and save the data as a local variables 
 
 ## How many hours that you work?
-8 hours per day from Monday to Friday Total: 50 hours
+8 hours per day from Monday to Friday Total: 40 hours
