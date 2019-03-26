@@ -1,6 +1,7 @@
 ## What have you done so far( after the last report)?
 I made a very interactive heatmap for the Skin Cancer Index (SCI) by Goole Chart Library.
 Every time you hover a country on map, it will displays the information about that country on a table.
+Demo: http://reliance-research.com/skin-cancer-index/
 
 ## What am i planning to do before next status report?
 Making the last visualization for Women in Tech
